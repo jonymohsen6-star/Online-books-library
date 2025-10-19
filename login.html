@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+           
+        }
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #ffffff;
+            background-position: center;
+            background-size: cover;
+            
+        }
+        section{
+            position: relative;
+            max-width: 400px;
+            background-color: #000000;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 3rem;
+            box-shadow: 0 0 50px rgb(0, 0, 0);
+            
+        }
+        h1{
+            font-size: 2rem;
+            color: #ffffff;
+            text-align: center;
+        }
+        .inputbox{
+            position: relative;
+            margin: 20px 0;
+            max-width: 310px;
+            border-bottom: 2px solid #ffffff;
+        }
+        .inputbox label{
+            position: absolute;
+            top: 30%;
+            left: 5px;
+            color: #ffffff;
+            font-size: 1rem;
+            pointer-events: none;
+           
+        }
+        
+        .inputbox input{
+            width: 100%;
+            height: 60px;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            padding: 0 35px 0 5px;
+            color: #ffffff;
+        }
+        .inputbox ion-icon{
+            position: absolute;
+            right: 10px;
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+        }
+        .forget{
+            margin: 35px 0;
+            font-size: 0.85rem;
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+        }
+        .forget label{
+            display: flex;
+            align-items: center;
+        }
+        .forget label input{
+            margin-right: 3px;
+        }
+        .forget a{
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        .forget a:hover{
+            text-decoration: underline;
+        }
+        button{
+            width: 100%;
+            height: 40px;
+            border-radius: 40px;
+            background-color: #ffffff;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.4 ease;
+        }
+        button:hover{
+            background-color: rgba(255, 255, 255, 0.5);
+        }
+        .register{
+            font-size: 0.9rem;
+            color: #ffffff;
+            text-align: 50px 0 50px;
+        }
+        .register p a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+        }
+        .register p a:hover{
+            text-decoration: underline;
+        }
+        ::placeholder{
+            color: #ffffff;
+        }
+    </style>
+</head>
+ <body> <section>
+        <form>
+            <h1>Login</h1>
+            <div class="inputbox">
+                <ion-icon name="mail-outline"></ion-icon>
+                <input type="email" placeholder="Email" required>
+                <label for=""></label>
+            </div>
+            <div class="inputbox">
+                <ion-icon name="lock-closed-outline"></ion-icon>
+                <input type="password" placeholder="password" required>
+                <label for=""></label>
+            </div>
+            <div class="forget">
+                <label for=""><input type="checkbox">Remember Me</label>
+                <a href="#">Forget Passward !</a>
+            </div>
+            <button>Login</button>
+            <div class="register"><br>
+                <p>Dont have a account <a href="file:///F:/New%20folder/1/signup.html">  Register !</a></p>
+            </div>
+        </form>
+    </section>
+   
+ </body>
+</html>
